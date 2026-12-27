@@ -1,5 +1,5 @@
 annotated-types==0.7.0
-pytest==8.3.5
+pytest==9.0.3
 pytest-asyncio==0.24.0
 anyio==4.12.1
 asyncpg==0.30.0
